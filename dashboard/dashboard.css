@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    background: #1e3c72;
+    color: #fff;
+    padding: 25px;
+}
+
+.sidebar h2 {
+    margin-bottom: 30px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.sidebar a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: #2a5298;
+}
+
+/* Main content */
+.main {
+    flex: 1;
+    padding: 30px;
+}
+
+.header {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #1e3c72;
+}
+
+.card p {
+    color: #555;
+    font-size: 14px;
+}
+.sidebar a {
+    position: relative;
+    z-index: 10;
+}
+.cards {
+    margin-top: 20px;
+}
+
+.card input {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.btn-accept {
+    background: #2ecc71;
+    color: white;
+    padding: 6px 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+
+.btn-reject {
+    background: #e74c3c;
+    color: white;
+    padding: 6px 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.card ul li {
+    margin: 8px 0;
+}
+
+.card ul li a {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: 500;
+}
+
+.card ul li a:hover {
+    text-decoration: underline;
+}
+.badge {
+    background: red;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    margin-left: 8px;
+}
+.chat-box {
+    border: 1px solid #ddd;
+    padding: 10px;
+    height: 260px;
+    overflow-y: auto;
+    background: #f0f2f5;
+    margin-bottom: 15px;
+}
+
+.chat-message {
+    max-width: 65%;
+    padding: 8px 12px;
+    border-radius: 10px;
+    margin: 6px 0;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.sent {
+    background: #dcf8c6;
+    margin-left: auto;
+    text-align: right;
+}
+
+.received {
+    background: #ffffff;
+    margin-right: auto;
+}
+.badge {
+    background: red;
+    color: white;
+    padding: 5px;
+}
+.sidebar a.logout {
+    margin-top: 30px;
+    background: #e74c3c;
+    color: #fff;
+}
+.chat-box {
+    border: 1px solid #ddd;
+    padding: 10px;
+    height: 260px;
+    overflow-y: auto;
+    background: #f0f2f5;
+    margin-bottom: 15px;
+}
+
+.chat-message {
+    max-width: 65%;
+    padding: 8px 12px;
+    border-radius: 10px;
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.sent {
+    background: #dcf8c6;
+    margin-left: auto;
+}
+
+.received {
+    background: #ffffff;
+    margin-right: auto;
+}
+.badge {
+    background: red;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    margin-left: 6px;
+}
+
+.chat-box {
+    background: #f0f2f5;
+    padding: 10px;
+    height: 260px;
+    overflow-y: auto;
+    margin: 15px 0;
+}
+
+.chat-message {
+    max-width: 65%;
+    padding: 8px 12px;
+    border-radius: 10px;
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.sent {
+    background: #dcf8c6;
+    margin-left: auto;
+}
+
+.received {
+    background: #fff;
+    margin-right: auto;
+}
+
+.logout {
+    margin-top: 30px;
+    background: #e74c3c;
+    color: white;
+}
+.alumni-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.alumni-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.alumni-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.alumni-card h4 {
+    margin: 0 0 10px;
+    color: #1e3c72;
+    font-size: 18px;
+}
+
+.alumni-card p {
+    margin: 5px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.alumni-card .chat-now {
+    margin-top: 15px;
+    color: #1e3c72;
+    font-weight: 600;
+    text-align: right;
+    font-size: 15px;
+}
+/* Add this to dashboard.css or inside <style> tag */
+.alumni-list li {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    transition: background 0.2s;
+}
+
+.alumni-list li:hover {
+    background: #f8f9fa;
+    cursor: pointer;
+}
+
+.alumni-list a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+}
