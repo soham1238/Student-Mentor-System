@@ -301,5 +301,11 @@ $my_blogs = mysqli_query($conn, "SELECT * FROM blogs WHERE alumni_id = '$user_id
     });
 </script>
 
+<!-- Vercel Web Analytics -->
+<script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+
 </body>
 </html>

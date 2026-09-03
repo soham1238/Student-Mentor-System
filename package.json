@@ -1,0 +1,23 @@
+{
+  "name": "student-mentor-system",
+  "version": "1.0.0",
+  "description": "A centralized platform that connects students with experienced alumni for career guidance, mentorship, and professional networking.",
+  "main": "index.php",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/soham1238/Student-Mentor-System.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/soham1238/Student-Mentor-System/issues"
+  },
+  "homepage": "https://github.com/soham1238/Student-Mentor-System#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
