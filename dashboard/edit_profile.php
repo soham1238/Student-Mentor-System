@@ -201,3 +201,9 @@ if (isset($_POST['update_profile'])) {
         toggleOther();
     })();
 </script>
+
+<!-- Vercel Web Analytics -->
+<script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
